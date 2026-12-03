@@ -27,7 +27,11 @@ Outside work I follow my curiosity into graphics, systems programming, AI agents
 Latest: [What a WhatsApp conversation taught me about system design](https://raunakgurud.vercel.app/blog/2026-12-03-whatsapp-system-design)
 
 <!-- BLOG-POST-LIST:START -->
-- [Automate Your Blog Publishing Workflow with GitHub Actions](https://raunakgurud.hashnode.dev/automate-your-blog-publishing-workflow-with-github-actions)
+- [Automate Your Blog Publishing Workflow with GitHub Actions](https://blog.raunakgurud.com/automate-your-blog-publishing)
+- [WebSockets Unlocked: Mastering scale of websockets](https://blog.raunakgurud.com/mastering-scale-of-websockets)
+- [Mastering Docker Multistage Builds](https://blog.raunakgurud.com/mastering-docker-multistage-builds)
+- [WebSockets Unlocked:  Mastering the Art of Real-Time Communication](https://blog.raunakgurud.com/websockets-unlocked-mastering-the-art-of-real-time-communication)
+- [Will Bun replace Node ???](https://blog.raunakgurud.com/will-bun-replace-node)
 <!-- BLOG-POST-LIST:END -->
 
 ---
