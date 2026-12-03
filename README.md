@@ -24,14 +24,12 @@ Outside work I follow my curiosity into graphics, systems programming, AI agents
 
 ### Writing
 
-Latest: [What a WhatsApp conversation taught me about system design](https://raunakgurud.vercel.app/blog/2026-12-03-whatsapp-system-design)
-
 <!-- BLOG-POST-LIST:START -->
-- [Automate Your Blog Publishing Workflow with GitHub Actions](https://blog.raunakgurud.com/automate-your-blog-publishing)
-- [WebSockets Unlocked: Mastering scale of websockets](https://blog.raunakgurud.com/mastering-scale-of-websockets)
-- [Mastering Docker Multistage Builds](https://blog.raunakgurud.com/mastering-docker-multistage-builds)
-- [WebSockets Unlocked:  Mastering the Art of Real-Time Communication](https://blog.raunakgurud.com/websockets-unlocked-mastering-the-art-of-real-time-communication)
-- [Will Bun replace Node ???](https://blog.raunakgurud.com/will-bun-replace-node)
+- [What a WhatsApp conversation taught me about system design](https://raunakgurud.vercel.app/blog/2026-12-03-whatsapp-system-design)
+- [Automate Blog Publishing with GitHub Actions](https://raunakgurud.vercel.app/blog/2024-02-03-hashnode-publish)
+- [Mastering scale of websockets](https://raunakgurud.vercel.app/blog/2024-01-24-websockets2)
+- [Mastering Docker Multistage Builds](https://raunakgurud.vercel.app/blog/2024-01-19-multistage-docker)
+- [Mastering Realtime Communication](https://raunakgurud.vercel.app/blog/2024-01-15-websockets)
 <!-- BLOG-POST-LIST:END -->
 
 ---

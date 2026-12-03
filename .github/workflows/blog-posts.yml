@@ -1,8 +1,11 @@
 name: Latest blog posts
 
+# Reads the portfolio's RSS feed and rewrites the list in README.md.
+# Manual trigger only for now: the feed goes live with the next portfolio deploy.
+# After that, add a schedule, for example:
+#   schedule:
+#     - cron: "0 3 * * *"
 on:
-  schedule:
-    - cron: "0 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,7 +18,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          # Once the portfolio's /rss.xml is deployed, switch to:
-          # https://raunakgurud.vercel.app/rss.xml
-          feed_list: "https://raunakgurud.hashnode.dev/rss.xml"
+          feed_list: "https://raunakgurud.vercel.app/rss.xml"
           max_post_count: 5
