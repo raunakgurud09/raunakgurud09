@@ -8,7 +8,7 @@ Outside work I follow my curiosity into graphics, systems programming, AI agents
 
 | Project | What it is |
 |---|---|
-| **[realtime](https://github.com/raunakgurud09/realtime)** | Chat scaled across Node servers with WebSockets, Redis pub/sub and Kafka. Written up as a blog series. [Demo](https://realtimeio.vercel.app) |
+| **[realtime](https://github.com/raunakgurud09/realtime)** | Real-time chat and video calls with Socket.IO rooms and WebRTC, plus a Redis pub/sub path for multiple servers. Written up as a blog series. [Demo](https://realtimeio.vercel.app) |
 | **[scale](https://github.com/raunakgurud09/scale)** | API throughput experiments with BullMQ workers and Redis queues in a TypeScript monorepo |
 | **[pixel-world](https://github.com/raunakgurud09/pixel-world)** | Endless procedural 3D world: three.js, Web Worker chunk meshing, custom GLSL shaders. [Explore it](https://raunakgurud09.github.io/pixel-world/) |
 | **[goup](https://github.com/raunakgurud09/goup)** | Go CLI that finds and verifies work email addresses over MX and SMTP, with a Bubble Tea TUI |
