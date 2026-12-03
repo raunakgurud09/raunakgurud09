@@ -1,0 +1,21 @@
+name: Latest blog posts
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          # Once the portfolio's /rss.xml is deployed, switch to:
+          # https://raunakgurud.vercel.app/rss.xml
+          feed_list: "https://raunakgurud.hashnode.dev/rss.xml"
+          max_post_count: 5

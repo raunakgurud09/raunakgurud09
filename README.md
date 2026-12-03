@@ -1,9 +1,35 @@
 ## Raunak Gurud
 
-Full stack engineer at [Iden](https://idenhq.com). I build products end-to-end — APIs that handle load, real-time systems, and the interfaces on top of them. TypeScript all the way through.
+Software engineer at [Iden](https://idenhq.com) in Bangalore. I build products end to end: the interface, the APIs behind it, and the queues and real-time systems that keep it standing under load.
 
-I document what I learn as I build: [raunakgurud.hashnode.dev](https://raunakgurud.hashnode.dev)
+Outside work I follow my curiosity into graphics, systems programming, AI agents and spaceflight, and I write up what I learn.
+
+### Selected work
+
+| Project | What it is |
+|---|---|
+| **[realtime](https://github.com/raunakgurud09/realtime)** | Chat scaled across Node servers with WebSockets, Redis pub/sub and Kafka. Written up as a blog series. [Demo](https://realtimeio.vercel.app) |
+| **[scale](https://github.com/raunakgurud09/scale)** | API throughput experiments with BullMQ workers and Redis queues in a TypeScript monorepo |
+| **[pixel-world](https://github.com/raunakgurud09/pixel-world)** | Endless procedural 3D world: three.js, Web Worker chunk meshing, custom GLSL shaders. [Explore it](https://raunakgurud09.github.io/pixel-world/) |
+| **[goup](https://github.com/raunakgurud09/goup)** | Go CLI that finds and verifies work email addresses over MX and SMTP, with a Bubble Tea TUI |
+| **[hashnode-publish](https://github.com/raunakgurud09/hashnode-publish)** | GitHub Action that publishes Markdown to Hashnode on push |
+| **[agent](https://github.com/raunakgurud09/agent)** | Computer-action agent: vector intent retrieval, LangChain tool calling, and a safety policy in front of every action |
+
+### Currently exploring
+
+- **Graphics and games:** shaders and procedural generation ([pixel-world](https://github.com/raunakgurud09/pixel-world), [pixel-runner](https://raunakgurud09.github.io/pixel-runner/))
+- **Systems:** Go and Rust beyond the web server
+- **AI agents:** retrieval, tool use and guardrails
+- **Space:** an interactive Voyager 1 model for my portfolio
+
+### Writing
+
+Latest: [What a WhatsApp conversation taught me about system design](https://raunakgurud.vercel.app/blog/2026-12-03-whatsapp-system-design)
+
+<!-- BLOG-POST-LIST:START -->
+- [Automate Your Blog Publishing Workflow with GitHub Actions](https://raunakgurud.hashnode.dev/automate-your-blog-publishing-workflow-with-github-actions)
+<!-- BLOG-POST-LIST:END -->
 
 ---
 
-[Portfolio](https://raunakgurud.vercel.app) · [LinkedIn](https://www.linkedin.com/in/raunak-gurud-3b8261205/) · [Twitter](https://twitter.com/RaunakGurud) · raunak@idenhq.com
+[Portfolio](https://raunakgurud.vercel.app) · [Blog](https://raunakgurud.vercel.app/blog) · [LinkedIn](https://www.linkedin.com/in/raunak-gurud-3b8261205/) · [Twitter](https://twitter.com/RaunakGurud) · raunak@idenhq.com
